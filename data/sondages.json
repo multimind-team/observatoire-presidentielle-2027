@@ -6,17 +6,17 @@
     "institut_reference": "Agrégation consolidée des intentions de vote (IFOP, Elabe, OpinionWay, Ipsos)",
     "echantillon_moyen": 1500,
     "marge_erreur_statistique": "± 1,5 à 2,5 points (IC 95%)",
-    "derniere_veille_automatique": "2026-11-24 21:23:37",
+    "derniere_veille_automatique": "2026-12-01 07:33:12",
     "statut_veille": "Veille automatisée multi-sources (Lundi 18h) : Presse, Instituts, Partis, Think Tanks",
     "dernieres_alertes_detectees": [
-      "[Candidats & Programmes] Présidentielle 2027 : Gabriel Attal presse Edouard Philippe de « proposer une autre modalité de départage », face à son refus de la primaire (Le Monde (Élection Présidentielle 2027))",
-      "[Candidats & Programmes] Présidentielle 2027 : devant des maires, Marine Le Pen promet plus de « liberté » pour les communes et veut s’attaquer au « millefeuille territorial » (Le Monde (Élection Présidentielle 2027))",
-      "[Candidats & Programmes] Présidentielle 2027 : Edouard Philippe a voté pour David Lisnard à la présidence de l’AMF, mais fustige sa posture dans la course à l’Elysée (Le Monde (Élection Présidentielle 2027))",
-      "[Candidats & Programmes] Présidentielle 2027 : « Ce qui s’effrite sous nos yeux, c’est la légitimité d’un régime bâti sur l’idée de faire barrage au RN » (Le Monde (Élection Présidentielle 2027))",
-      "[Candidats & Programmes] Jean-Luc Mélenchon tiendra un meeting le samedi 9 janvier à Montpellier (Le Monde (Élection Présidentielle 2027))",
-      "[Candidats & Programmes] François Bayrou fustige la posture de David Lisnard, qui souhaite une primaire de la droite et du centre (Le Monde (Élection Présidentielle 2027))",
-      "[Candidats & Programmes] Le congrès des maires de France s’ouvre sur fond de course à la présidentielle et de protestations autour de la double candidature de David Lisnard (Le Monde (Élection Présidentielle 2027))",
-      "[Sondages] Présidentielle 2027 : « Face au RN, beaucoup va se jouer sur la capacité d’Edouard Philippe ou de Raphaël Glucksmann à s’imposer au centre » (Le Monde (Élection Présidentielle 2027))"
+      "[Candidats & Programmes] Présidentielle 2027 : chez Gérard Larcher, un dîner presque pour rien entre les quatre candidats de la droite et du centre (Le Monde (Élection Présidentielle 2027))",
+      "[Budget & Chiffrage] Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ? (Le Monde (Élection Présidentielle 2027))",
+      "[Candidats & Programmes] Présidentielle 2027 : Marine Tondelier ouvre la voie au retrait de sa candidature après avoir trouvé un accord de « coalition » avec LFI (Le Monde (Élection Présidentielle 2027))",
+      "[Candidats & Programmes] Présidentielle 2027 : les « divergences » demeurent entre Gabriel Attal, Edouard Philippe, Bruno Retailleau et David Lisnard après une réunion au Sénat, constate Gérard Larcher (Le Monde (Élection Présidentielle 2027))",
+      "[Candidats & Programmes] Présidentielle 2027 : Emmanuel Macron appelle Donald Trump à ne pas « s’ingérer » dans l’élection (Le Monde (Élection Présidentielle 2027))",
+      "[Candidats & Programmes] Présidentielle 2027 : Marine Tondelier annonce un « accord de coalition » avec LFI qui sera soumis au vote des adhérents (Le Monde (Élection Présidentielle 2027))",
+      "[Candidats & Programmes] Présidentielle 2027 : le groupe des députés Libertés, indépendants, outre-mer et territoires rattrapé par ses divisions à cinq mois du scrutin (Le Monde (Élection Présidentielle 2027))",
+      "[Candidats & Programmes] Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères : « Les candidats à la présidentielle doivent s’engager à convoquer un référendum proposant d’instaurer un scrutin proportionnel et le vote à 16 ans » (Le Monde (Élection Présidentielle 2027))"
     ],
     "sources_surveillees": {
       "nb_instituts_sondages": 8,
